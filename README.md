@@ -142,6 +142,16 @@ Pretext doesn't try to be a full font rendering engine (yet?). It currently targ
 
 See [DEVELOPMENT.md](DEVELOPMENT.md) for the dev setup and commands.
 
+## Browser Support
+
+Pretext works in all modern browsers that support `Intl.Segmenter` and the Canvas `measureText` API:
+
+- **Chrome / Chromium** (v94+)
+- **Firefox** (v125+)
+- **Safari** (v17.4+)
+
+Server-side / Node.js support is planned but not yet available — Pretext currently requires a browser canvas context for text measurement.
+
 ## Credits
 
 Sebastian Markbage first planted the seed with [text-layout](https://github.com/chenglou/text-layout) last decade. His design — canvas `measureText` for shaping, bidi from pdf.js, streaming line breaking — informed the architecture we kept pushing forward here.
